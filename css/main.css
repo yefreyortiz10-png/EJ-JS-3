@@ -123,3 +123,16 @@ body {
     font-size: 1em;
     z-index: 100;
 }
+
+#nivel, #nickname {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white !important;
+    font-size: 1em;
+    z-index: 100;
+}
+
+#nickname {
+    top: 35px;
+}
